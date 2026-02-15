@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdk9"
+version = "0.1.0"
+description = "Prioritization and resource-allocation mechanism for symbolic AI reasoning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "GDK9 Maintainers" }
+]
+keywords = ["symbolic-ai", "reasoning", "resource-allocation", "pipeline"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent"
+]
+
+dependencies = []
+
+[project.scripts]
+gdk9-pipeline = "gdk9_pipeline:main"
+gdk9-kernel = "gdk9_program:main"
+
+[tool.setuptools]
+py-modules = ["gdk9_pipeline", "gdk9_program", "telegram_gdk9_bot"]
